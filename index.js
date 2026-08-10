@@ -23,8 +23,8 @@ function calculateEMI(){
     if (model=="Nexus ST"){
         vehiclePrice=122500
       }  
-    if (model=="Magnus GRAND"){
-        vehiclePrice=107100
+    if (model=="Magnus FE13B"){
+        vehiclePrice=129500
       }  
     if (model=="Magnus GMAX"){
         vehiclePrice=122500
