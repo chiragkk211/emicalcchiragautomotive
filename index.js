@@ -11,10 +11,10 @@ function calculateEMI(){
     
 
     if (model=="Magnus NEO"){
-      vehiclePrice=110500
+      vehiclePrice=112100
     }
     if(model=="Nexus EX"){
-      vehiclePrice=148500
+      vehiclePrice=150100
     }
     if(model=="Primus"){
         vehiclePrice=123200
@@ -24,10 +24,10 @@ function calculateEMI(){
         vehiclePrice=122500
       }  
     if (model=="Magnus FE13B"){
-        vehiclePrice=129500
+        vehiclePrice=131100
       }  
     if (model=="Magnus GMAX"){
-        vehiclePrice=122500
+        vehiclePrice=124100
       } 
     
     if (bank=="Bajaj"){
