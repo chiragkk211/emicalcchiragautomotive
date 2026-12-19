@@ -14,7 +14,7 @@ function calculateEMI(){
       vehiclePrice=112100
     }
     if(model=="Nexus EX"){
-      vehiclePrice=150100
+      vehiclePrice=157100
     }
     if(model=="Primus"){
         vehiclePrice=123200
